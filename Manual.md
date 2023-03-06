@@ -24,11 +24,11 @@ Once, the user modifies the tables or uploads an input excel file, the `fcm_layo
 The back-end code, could run in two modes: i. naive FCM simulation and ii. Monte Carlo FCM (MCFCM) simulation. The latter is automatically activated if users select the _Input nodes variation_ or/and _weights variation_ box(es). Otherwise the _naive FCM simulation_ mode is activated.
  
  
-### Naive FCM simulation
+### i. Naive FCM simulation
 This simulation mode is activated when weights and input node values are constants. The iterative FCM formula is executed until 
 the convergence for all nodes.
 
-### Monte Carlo FCM (MCFCM) simulation:
+### ii. Monte Carlo FCM (MCFCM) simulation:
 If users choose to have variable input node values and/or weights, the application runs a MCFCM mode, employing the Beta distribution; the procedure of _Naive FCM simulation_ mode is executed N times. For each iteration the input node values and/or the weights are sampled by the Beta distribution. The parameter _N_ and the standard deviation of the Beta distribution are specified by the users via the corresponding selecting-boxes of _MCFCM simulation parameters_ panel.
 
 ## Results:
