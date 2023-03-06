@@ -19,7 +19,7 @@ Once, the user modifies the tables or uploads an input excel file, the `fcm_layo
 ## Configuration of simulation parameters: 
 Ιn the _MCFCM simulation parameters_ panel (lower left-hand side of GUI) users can choose if the input node values or/and the weights are considered random variables, adding a parameter of uncertainty. If so, users can specify the standard deviation and also choose if zero weights will also be considered random variables by ticking the _variance of zero weights_ box. Next, the user can choose the parameter λ and the transfer function. Lastly, the FCM simulation is run by clicking the "Execute simulation" button.
 
-# Simulation
+## Simulation
 Τhe application is set in such a way that all values fall within the "almost-linear" region of the transfer function. If users choose to manually insert the value of parameter λ, the application provides a warning in case the parameter λ yields node values outside the "almost-linear" region.
 The back-end code, could run in two modes: i. naive FCM simulation and ii. Monte Carlo FCM (MCFCM) simulation. The latter is automatically activated if users select the _Input nodes variation_ or/and _weights variation_ box(es). Otherwise the _naive FCM simulation_ mode is activated.
  
